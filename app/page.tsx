@@ -1,8 +1,18 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { JsonLd } from "./components/json-ld";
+import { ProductCard } from "./components/product-card";
+import { visibleProducts } from "./products";
+import { homeJsonLd } from "./structured-data";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
     <main className="flex-1">
+      <JsonLd data={homeJsonLd()} />
       <section className="relative overflow-hidden px-6 pt-24 pb-20 sm:pt-32 sm:pb-28">
         <div
           aria-hidden
@@ -26,7 +36,7 @@ export default function Home() {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-neutral-500">
             <a
-              href="#work"
+              href="#products"
               className="hover:text-neutral-200 transition-colors"
             >
               What we&apos;re building →
@@ -130,63 +140,28 @@ export default function Home() {
       </section>
 
       <section
-        id="work"
+        id="products"
         className="relative px-6 py-20 border-t border-neutral-900"
-        aria-labelledby="work-heading"
+        aria-labelledby="products-heading"
       >
         <div className="max-w-3xl mx-auto space-y-10">
           <div className="space-y-3">
             <p className="text-xs font-medium uppercase tracking-wider text-amber-500/80">
-              What we&apos;re building
+              What we make
             </p>
             <h2
-              id="work-heading"
+              id="products-heading"
               className="text-3xl sm:text-4xl font-semibold tracking-tight"
             >
-              Current work
+              Our products
             </h2>
           </div>
 
-          <article className="rounded-xl border border-neutral-900 bg-gradient-to-b from-neutral-950/80 to-neutral-950/40 p-8 space-y-5">
-            <div className="flex flex-wrap items-center gap-3">
-              <h3 className="text-2xl font-semibold tracking-tight text-neutral-100">
-                House Cup
-              </h3>
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-xs font-medium text-amber-400">
-                <span className="size-1.5 rounded-full bg-amber-400" />
-                In development
-              </span>
-            </div>
-            <p className="text-sm uppercase tracking-wide text-neutral-500">
-              Family · iOS, Android, and the web
-            </p>
-            <p className="text-neutral-300 leading-relaxed">
-              House Cup is a family point system for tracking children&apos;s
-              behavior, chores, and achievements. Parents define what matters
-              in their household, kids see their progress on a friendly
-              scoreboard, and the whole family gets a shared, lightweight way
-              to celebrate the everyday wins. We&apos;re currently preparing
-              the first release for the App Store, Google Play, and the web.
-            </p>
-            <ul className="grid gap-2 sm:grid-cols-2 text-sm text-neutral-400">
-              <li className="flex items-start gap-2">
-                <span className="mt-1 size-1 shrink-0 rounded-full bg-neutral-600" />
-                Configurable point rules per family
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="mt-1 size-1 shrink-0 rounded-full bg-neutral-600" />
-                Kid-friendly progress views
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="mt-1 size-1 shrink-0 rounded-full bg-neutral-600" />
-                Multi-parent and caregiver support
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="mt-1 size-1 shrink-0 rounded-full bg-neutral-600" />
-                Designed with COPPA in mind
-              </li>
-            </ul>
-          </article>
+          <div className="space-y-6">
+            {visibleProducts.map((product) => (
+              <ProductCard key={product.id} product={product} />
+            ))}
+          </div>
         </div>
       </section>
 

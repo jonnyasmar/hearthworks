@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { SITE_DESCRIPTION } from "./products";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,8 +19,7 @@ export const metadata: Metadata = {
     default: "Hearthworks — Independent software studio",
     template: "%s — Hearthworks",
   },
-  description:
-    "Hearthworks, LLC is a United States–based independent software studio. We design, build, and operate our own web and mobile products end-to-end.",
+  description: SITE_DESCRIPTION,
   applicationName: "Hearthworks",
   authors: [{ name: "Hearthworks, LLC" }],
   creator: "Hearthworks, LLC",
@@ -29,14 +29,12 @@ export const metadata: Metadata = {
     url: "https://hearthworks.dev",
     siteName: "Hearthworks",
     title: "Hearthworks — Independent software studio",
-    description:
-      "Hearthworks, LLC is a United States–based independent software studio. We design, build, and operate our own web and mobile products end-to-end.",
+    description: SITE_DESCRIPTION,
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Hearthworks — Independent software studio",
-    description:
-      "Hearthworks, LLC is a United States–based independent software studio. We design, build, and operate our own web and mobile products end-to-end.",
+    description: SITE_DESCRIPTION,
   },
 };
 

@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/terms" },
   title: "Terms of Use — Hearthworks",
   description:
     "Terms governing the use of the Hearthworks, LLC website at hearthworks.dev.",

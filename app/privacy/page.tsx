@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy" },
   title: "Privacy Policy — Hearthworks",
   description:
     "How Hearthworks, LLC handles information collected through hearthworks.dev.",
