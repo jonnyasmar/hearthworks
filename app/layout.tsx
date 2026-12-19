@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Image from "next/image";
+import Link from "next/link";
 import "./globals.css";
 import { SITE_DESCRIPTION } from "./products";
 
@@ -49,6 +51,21 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-neutral-950 text-neutral-100">
+        <header className="w-full px-6 pt-6 sm:pt-8">
+          <div className="mx-auto flex max-w-5xl items-center">
+            <Link href="/" aria-label="Hearthworks home">
+              <Image
+                src="/hearthworks-lockup.svg"
+                alt="Hearthworks"
+                width={870}
+                height={238}
+                unoptimized
+                priority
+                className="h-9 w-auto sm:h-11"
+              />
+            </Link>
+          </div>
+        </header>
         {children}
       </body>
     </html>
