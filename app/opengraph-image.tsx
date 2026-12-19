@@ -18,8 +18,10 @@ export default function Image() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "0 96px",
-          background: "#0a0a0a",
-          color: "#ededed",
+          background: "#170e09",
+          backgroundImage:
+            "radial-gradient(circle at 88% 12%, rgba(242,106,28,0.30), rgba(242,106,28,0) 55%)",
+          color: "#f7ebdc",
         }}
       >
         { }
@@ -29,7 +31,7 @@ export default function Image() {
             marginTop: 48,
             fontSize: 40,
             lineHeight: 1.35,
-            color: "#a3a3a3",
+            color: "#d6bea4",
             maxWidth: 820,
           }}
         >
@@ -41,9 +43,8 @@ export default function Image() {
             top: 0,
             left: 0,
             right: 0,
-            height: 4,
-            background: "#f59e0b",
-            opacity: 0.5,
+            height: 6,
+            background: "linear-gradient(90deg, #f59e0b, #f26a1c)",
           }}
         />
       </div>

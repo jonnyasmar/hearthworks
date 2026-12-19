@@ -33,6 +33,10 @@ export type Product = {
   /** One line, taken from the product's own live site. */
   tagline: string;
   url: string;
+  /** Square app icon under public/, shown on the card. */
+  icon?: string;
+  /** The product's own signature colour, used for the card's glow. */
+  accent: string;
   supportUrl?: string;
   privacyUrl?: string;
   appStoreUrl?: string;
@@ -52,6 +56,8 @@ const PRODUCTS: Product[] = [
     tagline:
       "A family points and rewards app. Parents give kids points for chores, kindness and effort, and kids save up for rewards their parents choose.",
     url: "https://housecup.app",
+    icon: "/products/house-cup.webp",
+    accent: "#f5d896",
     supportUrl: "https://housecup.app/support",
     privacyUrl: "https://housecup.app/privacy",
     appStoreUrl:
@@ -69,6 +75,8 @@ const PRODUCTS: Product[] = [
     tagline:
       "A voice note with a video of your screen. Plain files, on your Mac — no account, no subscription.",
     url: "https://spake.app",
+    icon: "/products/spake.webp",
+    accent: "#c4543a",
     supportUrl: "https://spake.app/support",
     privacyUrl: "https://spake.app/privacy",
     applicationCategory: "ProductivityApplication",
@@ -82,6 +90,7 @@ const PRODUCTS: Product[] = [
     eyebrow: "Design",
     tagline: "A human gut-check for AI-made design.",
     url: "https://tastetest.ing",
+    accent: "#fb923c",
     applicationCategory: "DesignApplication",
     operatingSystem: "Web",
     visible: SHOW_TASTETEST,
