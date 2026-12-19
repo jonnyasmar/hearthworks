@@ -36,9 +36,6 @@ const PRINCIPLES = [
   },
 ];
 
-const eyebrow =
-  "inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.14em] text-glow";
-
 export default function Home() {
   return (
     <main className="flex-1 overflow-x-clip">
@@ -46,16 +43,9 @@ export default function Home() {
 
       {/* Hero ------------------------------------------------------------ */}
       <section className="relative px-5 pb-10 pt-6 sm:px-8 sm:pb-16 sm:pt-12">
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-32 bottom-0 -z-10">
-          <div className="absolute left-1/2 top-0 h-[620px] w-[760px] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(242,106,28,0.20),rgba(242,106,28,0.06)_55%,transparent)] lg:left-[72%]" />
-        </div>
 
         <div className="mx-auto grid max-w-6xl items-center gap-6 lg:grid-cols-[1.1fr_1fr] lg:gap-12">
           <div className="relative isolate mx-auto w-full max-w-[260px] sm:max-w-[320px] lg:order-2 lg:max-w-[440px]">
-            <div
-              aria-hidden
-              className="absolute inset-[12%] -z-10 rounded-full bg-flame/25 blur-3xl"
-            />
             <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
               {SPARKS.map((s) => (
                 <span
@@ -77,11 +67,7 @@ export default function Home() {
           </div>
 
           <div className="text-center lg:order-1 lg:text-left">
-            <p className="inline-flex items-center gap-2 rounded-full border border-neutral-800 bg-neutral-900/70 px-3.5 py-1.5 text-[0.8125rem] font-medium text-neutral-300">
-              <span className="size-1.5 rounded-full bg-gear shadow-[0_0_8px_2px_rgba(245,158,11,0.6)]" />
-              Independent software studio · United States
-            </p>
-            <h1 className="mt-6 text-[2.5rem] font-semibold leading-[1.04] tracking-[-0.02em] text-cream sm:text-6xl lg:text-[4.5rem]">
+            <h1 className="text-[2.5rem] font-semibold leading-[1.04] tracking-[-0.02em] text-cream sm:text-6xl lg:text-[4.5rem]">
               Software from a{" "}
               <span className="whitespace-nowrap">
                 <span className="relative inline-block text-flame">
@@ -111,7 +97,7 @@ export default function Home() {
             <div className="mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start">
               <a
                 href="#products"
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-flame px-6 font-semibold text-neutral-950 shadow-[0_8px_30px_-6px_rgba(242,106,28,0.65)] transition-[background-color,transform] hover:bg-glow active:scale-[0.98]"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-flame px-6 font-semibold text-neutral-950 transition-[background-color,transform] hover:bg-glow active:scale-[0.98]"
               >
                 See what we make
                 <span aria-hidden>→</span>
@@ -133,9 +119,8 @@ export default function Home() {
         className="scroll-mt-6 px-5 py-10 sm:px-8 sm:py-16"
         aria-labelledby="about-heading"
       >
-        <div className="mx-auto grid max-w-6xl gap-6 rounded-[2rem] border border-neutral-800 bg-gradient-to-br from-neutral-900 to-neutral-900/40 p-6 sm:p-10 lg:grid-cols-[1fr_1.25fr] lg:gap-14 lg:p-14">
+        <div className="mx-auto grid max-w-6xl gap-6 rounded-[2rem] border border-neutral-800 bg-neutral-900/70 p-6 sm:p-10 lg:grid-cols-[1fr_1.25fr] lg:gap-14 lg:p-14">
           <div className="space-y-4">
-            <p className={eyebrow}>About</p>
             <h2
               id="about-heading"
               className="text-[2rem] font-semibold leading-[1.08] tracking-tight text-cream sm:text-5xl"
@@ -168,7 +153,6 @@ export default function Home() {
       >
         <div className="mx-auto max-w-6xl space-y-8 sm:space-y-10">
           <div className="space-y-4">
-            <p className={eyebrow}>How we work</p>
             <h2
               id="principles-heading"
               className="text-[2rem] font-semibold leading-[1.08] tracking-tight text-cream sm:text-5xl"
@@ -178,23 +162,15 @@ export default function Home() {
           </div>
 
           <ol className="grid gap-4 sm:gap-5 md:grid-cols-3">
-            {PRINCIPLES.map((p, i) => (
+            {PRINCIPLES.map((p) => (
               <li
                 key={p.title}
                 className="relative rounded-[1.75rem] border border-neutral-800 bg-neutral-900/60 p-6 sm:p-7"
               >
-                <div className="flex items-center gap-4 md:block">
-                <span
-                  aria-hidden
-                  className="font-display flex size-11 shrink-0 items-center justify-center rounded-2xl bg-flame/15 text-xl font-semibold text-glow ring-1 ring-flame/25 [font-variation-settings:'SOFT'_100]"
-                >
-                  {i + 1}
-                </span>
-                <h3 className="text-xl font-semibold text-cream md:mt-5">
+                <h3 className="text-xl font-semibold text-cream">
                   {p.title}
                 </h3>
-                </div>
-                <p className="mt-3 leading-relaxed text-neutral-300 md:mt-2">
+                <p className="mt-2 leading-relaxed text-neutral-300">
                   {p.body}
                 </p>
               </li>
@@ -211,7 +187,6 @@ export default function Home() {
       >
         <div className="mx-auto max-w-6xl space-y-8 sm:space-y-10">
           <div className="space-y-4">
-            <p className={eyebrow}>What we make</p>
             <h2
               id="products-heading"
               className="text-[2rem] font-semibold leading-[1.08] tracking-tight text-cream sm:text-5xl"
@@ -245,14 +220,9 @@ export default function Home() {
             loading="lazy"
             className="absolute -top-11 left-6 z-10 size-20 -rotate-12 drop-shadow-[0_10px_20px_rgba(0,0,0,0.5)] sm:-top-14 sm:left-12 sm:size-24"
           />
-          <div className="relative isolate overflow-hidden rounded-[2rem] border border-flame/30 bg-gradient-to-br from-[#3a1a0b] via-neutral-900 to-neutral-900 px-6 pb-8 pt-14 sm:px-12 sm:pb-12 sm:pt-16">
-            <div
-              aria-hidden
-              className="absolute -bottom-32 -right-24 -z-10 size-96 rounded-full bg-flame/20 blur-3xl"
-            />
+          <div className="relative isolate overflow-hidden rounded-[2rem] border border-neutral-800 bg-neutral-900/70 px-6 pb-8 pt-14 sm:px-12 sm:pb-12 sm:pt-16">
             <div className="grid gap-8 lg:grid-cols-[1.3fr_1fr] lg:items-end">
               <div className="space-y-4">
-                <p className={eyebrow}>Contact</p>
                 <h2
                   id="contact-heading"
                   className="text-[2.5rem] font-semibold leading-[1.02] tracking-tight text-cream sm:text-6xl"

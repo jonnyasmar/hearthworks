@@ -13,12 +13,6 @@ export function ProductCard({ product }: { product: Product }) {
       style={{ "--accent": product.accent } as CSSProperties}
       className="group relative isolate flex flex-col overflow-hidden rounded-[2rem] border border-neutral-800 bg-neutral-900/70 p-6 transition-colors hover:border-[color-mix(in_oklab,var(--accent)_45%,transparent)] sm:p-8"
     >
-      {/* The product's own colour, glowing up from the corner like a coal. */}
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -right-16 -top-20 -z-10 size-64 rounded-full opacity-[0.18] blur-3xl transition-opacity duration-500 group-hover:opacity-30"
-        style={{ background: "var(--accent)" }}
-      />
 
       <div className="flex items-center gap-4">
         {product.icon && (
