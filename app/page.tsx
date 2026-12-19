@@ -153,8 +153,7 @@ export default function Home() {
             <p>
               We&apos;re a small group, and we plan to stay that way. Our work
               is intentionally narrow: a handful of products we care about,
-              built carefully, and supported for the long-term by the people
-              who made them.
+              built carefully, and supported for the long term.
             </p>
           </div>
         </div>
