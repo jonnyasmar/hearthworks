@@ -28,11 +28,11 @@ const PRINCIPLES = [
   },
   {
     title: "Independence by design",
-    body: "We’re funded by our work. No clients, no investors — just a small studio answering to the people who pay for our software.",
+    body: "We’re funded by our work. No clients, no investors — just a family studio answering to the people who pay for our software.",
   },
   {
-    title: "Built to last",
-    body: "We’d rather support a small product for ten years than launch a new one every quarter. Durability is a feature.",
+    title: "Fewer, better things",
+    body: "We’d rather look after a few products well than launch a new one every quarter.",
   },
 ];
 
@@ -81,31 +81,32 @@ export default function Home() {
               <span className="size-1.5 rounded-full bg-gear shadow-[0_0_8px_2px_rgba(245,158,11,0.6)]" />
               Independent software studio · United States
             </p>
-            <h1 className="mt-6 text-[2.75rem] font-semibold leading-[1.02] tracking-[-0.02em] text-cream sm:text-6xl lg:text-[4.5rem]">
-              Small software, made{" "}
-              <span className="relative inline-block whitespace-nowrap text-flame">
-                by hand
-                <svg
-                  aria-hidden
-                  viewBox="0 0 200 16"
-                  preserveAspectRatio="none"
-                  className="absolute -bottom-1.5 left-0 h-3 w-full text-gear"
-                >
-                  <path
-                    d="M3 11 C 40 3, 70 14, 104 7 S 170 3, 197 9"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="5"
-                    strokeLinecap="round"
-                  />
-                </svg>
+            <h1 className="mt-6 text-[2.5rem] font-semibold leading-[1.04] tracking-[-0.02em] text-cream sm:text-6xl lg:text-[4.5rem]">
+              Software from a{" "}
+              <span className="whitespace-nowrap">
+                <span className="relative inline-block text-flame">
+                  family workshop
+                  <svg
+                    aria-hidden
+                    viewBox="0 0 200 16"
+                    preserveAspectRatio="none"
+                    className="absolute -bottom-1.5 left-0 h-3 w-full text-gear"
+                  >
+                    <path
+                      d="M3 11 C 40 3, 70 14, 104 7 S 170 3, 197 9"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="5"
+                      strokeLinecap="round"
+                    />
+                  </svg>
+                </span>
+                .
               </span>
-              , tended for years.
             </h1>
             <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-neutral-300 sm:text-xl lg:mx-0">
               We design, build, and operate our own software — funded by the
-              work, made for the long-term, and shaped by the people who use
-              it.
+              work and shaped by the people who use it.
             </p>
             <div className="mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start">
               <a
@@ -151,9 +152,9 @@ export default function Home() {
               tends to come from teams who use what they make every day.
             </p>
             <p>
-              We&apos;re a small group, and we plan to stay that way. Our work
-              is intentionally narrow: a handful of products we care about,
-              built carefully, and supported for the long term.
+              We&apos;re a family business, and that&apos;s the hearth in our
+              name. Our work is intentionally narrow: a handful of products we
+              care about, built carefully and looked after closely.
             </p>
           </div>
         </div>
